@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="contenedor">
+
+        <h1>Task Manager</h1>
+
+
+        <div id="contadorTareas">
+            <p> Tienes <span id="tareasCompletadas">0</span> de <span id="totalTareas">0</span> tareas completadas</p>
+        </div>
+
+        <div class="input seccionNT">
+            <label for="">Nombre tarea</label>
+            <div class="caja-texto">
+                <input id="nombreTarea" type="text" value="">
+            </div>
+        </div>
+
+        <div class="Categoria">
+            <label for="">Categoria</label>
+            <div>
+                <select id="categoriaTareas" onclick="mostrarOtraCategoria()">
+                    <option value="">Selecciona una categoria</option>
+                    <option value="Trabajo">Trabajo 💼</option>
+                    <option value="Estudio">Estudio 📚</option>
+                    <option value="Personal">Personal 🏠</option>
+                    <option value="Urgente">Urgente 🔴</option>
+                    <option value="Otra">Otra...</option>
+                </select>
+            </div>
+
+            <div id="categoriaOtra" style="display:none;">
+                <label for="otraCategoria">Escribe tu categoría</label>
+                <input type="text" id="otraCategoria" placeholder="Agrega la categoria">
+            </div>
+        </div>
+        
+        <div id="seccionCT">
+            <button id="crearTarea">Crear tarea</button>
+            <span id="mensajeError" style="display:none; color: yellow;">Ingresa una tarea</span>
+        </div>
+
+        <div id="limpiarT">
+            <button id="limpiarTareas" onclick="limpiarTareas()">Limpiar Tareas Completadas</button>
+            <br>
+            <span id="mensajeLimpiar" style="display:none; color: yellow;"></span>
+        </div>
+
+        <div id="seccionLT">
+            <h3>Lista de tareas</h3>
+            <ul id="listaTareas"></ul>
+        </div>
+        
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

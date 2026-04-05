@@ -1,0 +1,107 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Lucida Console", Courier, monospace;
+}
+
+body {
+  background-color: #b3b3ee;
+  display: flex;
+  justify-content: center;
+  padding: 30px 20px;
+  min-height: 100vh;
+}
+
+#contenedor {
+  max-width: 520px;
+  margin: auto; 
+  padding: 32px;
+  border-radius: 16px;
+  background-color: #8e44ad;
+  color: #eee;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  border: 2px solid #ccc;
+}
+
+h1 {
+  font-size: 1.8rem;
+  color: #b3b3ee;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#contadorTareas {
+  background-color: #7f8fff;
+  border-radius: 10px;
+  padding: 14px 18px;
+  font-size: 1rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+.seccionNT,
+.Categoria,
+#seccionLT {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.Categoria {
+  padding: 12px 0;
+}
+
+#categoriaOtra {
+  display: none;
+  margin-top: 4px;
+}
+
+#seccionCT,
+#limpiarT {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  background-color: #5a5ad1;
+  border: 1px solid #6d6def;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.marcarHecha {
+  background-color: #27ae60;
+  text-decoration: line-through;
+  color: #fff;
+}
+
+.urgente {
+  border: 2px solid red;
+  background-color: #ff4d4d;
+}
+
+button {
+  margin-left: 8px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
